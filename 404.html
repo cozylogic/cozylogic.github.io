@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cozylogic</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #f6f1e7; color: #2b2b2b; margin: 0; padding: 48px 20px; text-align: center; }
+  h1 { font-size: 1.4rem; }
+  .code { font-size: 4rem; font-weight: 800; letter-spacing: 0.3em; margin: 24px 0; padding-left: 0.3em; }
+  .button { display: inline-block; background: #e8590c; color: #fff; text-decoration: none; font-weight: 700; padding: 14px 28px; border-radius: 10px; font-size: 1.1rem; }
+  .note { margin-top: 28px; color: #666; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<div id="join" hidden>
+  <h1>Join a Splat Em! room</h1>
+  <div class="code" id="code"></div>
+  <a class="button" id="open" href="#">Open Splat Em!</a>
+  <p class="note">Splat Em! isn't in the stores yet.</p>
+</div>
+<div id="missing" hidden>
+  <h1>Page not found</h1>
+  <p><a href="/">Back to the Cozylogic home page</a></p>
+</div>
+<script>
+  var m = /^\/j\/([A-Za-z2-9]{5})\/?$/.exec(location.pathname);
+  var ok = m && !/[IOio]/.test(m[1]);
+  if (ok) {
+    var code = m[1].toUpperCase();
+    document.getElementById("code").textContent = code;
+    document.getElementById("open").href = "splatem://j/" + code;
+    document.getElementById("join").hidden = false;
+  } else {
+    document.getElementById("missing").hidden = false;
+  }
+</script>
+</body>
+</html>

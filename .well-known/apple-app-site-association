@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["C2YD642WZL.com.cozylogic.splatem"],
+        "components": [{ "/": "/j/*" }]
+      }
+    ],
+    "apps": [],
+    "appID": "C2YD642WZL.com.cozylogic.splatem",
+    "paths": ["/j/*"]
+  }
+}

@@ -3,7 +3,7 @@ layout: page
 title: "Plot & Bloom — Terms of Use"
 permalink: /plotandbloom/terms/
 ---
-_Last updated: 23 November 2026_
+_Last updated: 6 December 2026_
 
 These terms apply when you download or play Plot & Bloom ("the app"). The app is published by Cozylogic, a brand of Hybrid Aero Tech LLC ("we", "us"). By using the app you agree to these terms. If you do not agree, please do not use the app.
 
