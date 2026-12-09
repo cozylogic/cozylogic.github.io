@@ -2,7 +2,7 @@
 layout: home
 title: Cozylogic
 ---
-Cozylogic makes calm, cozy logic games for phones.
+Cozylogic makes small, friendly games for phones.
 
 ## Plot & Bloom
 
@@ -19,3 +19,11 @@ Fly a cute little cargo craft through wind, hills and starlight, and set it down
 - [Help and support](/haulanddrop/support/)
 - [Privacy policy](/haulanddrop/privacy/)
 - [Terms of use](/haulanddrop/terms/)
+
+## Splat Em!
+
+Paintball with friends: send a link, bots fill the empty slots, and one hit and you're out.
+
+- [Help and support](/splatem/support/)
+- [Privacy policy](/splatem/privacy/)
+- [Terms of use](/splatem/terms/)

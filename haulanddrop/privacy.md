@@ -3,7 +3,7 @@ layout: page
 title: "Haul & Drop — Privacy Policy"
 permalink: /haulanddrop/privacy/
 ---
-_Last updated: 7 December 2026_
+_Last updated: 8 December 2026_
 
 Haul & Drop ("the app") is published by Cozylogic, a brand of Hybrid Aero Tech LLC ("we"), which is responsible for the data described here. This policy explains what the app collects, why, and the choices you have.
 

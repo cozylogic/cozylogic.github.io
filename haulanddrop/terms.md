@@ -3,7 +3,7 @@ layout: page
 title: "Haul & Drop — Terms of Use"
 permalink: /haulanddrop/terms/
 ---
-_Last updated: 7 December 2026_
+_Last updated: 8 December 2026_
 
 These terms apply when you download or play Haul & Drop ("the app"). The app is published by Cozylogic, a brand of Hybrid Aero Tech LLC ("we", "us"). By using the app you agree to these terms. If you do not agree, please do not use the app.
 
